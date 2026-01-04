@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+const/db/config.php
+
+# Logs & cache
+*.log
+cache/
+tmp/
+
+# Uploads (optional – recommended)
+uploads/
+images/blog/
+images/uploads/
+
+# Vendor
+vendor/
